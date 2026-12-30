@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=soft&color=1F3A5F&height=150&text=Clarissa%20Agatha%20Darren&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=Information%20Systems%20%C2%B7%20Universitas%20Multimedia%20Nusantara&descSize=16&descAlignY=72" width="100%" alt="Clarissa Agatha Darren" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=1F3A5F&height=150&text=Clarissa%20Agatha%20Darren&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=Information%20Systems%20%C2%B7%20Big%20Data%20Analytics&descSize=16&descAlignY=72" width="100%" alt="Clarissa Agatha Darren" />
 
 <a href="https://www.linkedin.com/in/clarissaagatha"><img src="https://img.shields.io/badge/LinkedIn-1F3A5F?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:clarissaagatha28@gmail.com"><img src="https://img.shields.io/badge/Email-2E5C8A?style=for-the-badge" alt="Email" /></a>

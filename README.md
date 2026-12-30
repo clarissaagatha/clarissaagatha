@@ -21,9 +21,7 @@ I am an Information Systems student with hands-on experience in data visualizati
 ### Global Deforestation Visual Analytics
 `Tableau` · Team of 5
 
-An analysis of 25 years of Global Forest Watch data, presented in four linked dashboards on loss trends, drivers, carbon impact, and forecasts. Annual tree cover loss in 2021–2025 was 59.8% higher than in 2001–2005.
-
-[View the dashboards](https://public.tableau.com/shared/G4FF2DRPQ)
+An analysis of 25 years of Global Forest Watch data, presented in 4 linked dashboards on loss trends, drivers, carbon impact, and forecasts. Annual tree cover loss in 2021–2025 was 59.8% higher than in 2001–2005.
 
 ### Rumah123 Property Business Intelligence
 `SAS Viya` `SAS Studio`
@@ -33,17 +31,17 @@ A study of 3,545 house listings across Jabodetabek, from data cleaning and KPI d
 ### Post-Disaster Recovery Needs Classification
 `Python` `IndoBERT` `ResNet18` `Streamlit` · Team project
 
-Models that use text and photos from flood and landslide news in West Java to identify five types of recovery needs. The combined model scored highest (macro-F1 0.873 on 78 test articles) and was deployed as a web app.
+Models that use text and photos from flood and landslide news in West Java to identify 5 types of recovery needs. The combined model scored highest (macro-F1 0.873 on 78 test articles) and was deployed as a web app.
 
 ### Startup Layoff Severity Analysis
 `Python` · Team of 3
 
-An analysis of global startup layoffs from 2020 to 2024, comparing three models for classifying layoff severity. Logistic Regression performed best.
+An analysis of global startup layoffs from 2020 to 2024, comparing 3 models for classifying layoff severity. Logistic Regression performed best.
 
 ### Food Delivery Time Prediction
 `Python` `scikit-learn` · Team of 5
 
-A comparison of five regression models that predict delivery time from distance, traffic, weather, and courier experience. Linear Regression performed best, with an R² of 0.82 and an average error of about 6 minutes.
+A comparison of 5 regression models that predict delivery time from distance, traffic, weather, and courier experience. Linear Regression performed best, with an R² of 0.82 and an average error of about 6 minutes.
 
 ---
 
@@ -55,7 +53,7 @@ A comparison of five regression models that predict delivery time from distance,
 A donation app designed around user research, featuring clearer campaign tracking, a volunteer program, and donor rewards. The campaign detail prototype scored **84.5 on the System Usability Scale** with 10 respondents.
 
 ### Seenema · Cinema Booking Website
-`Laravel` · Team of 5 · **Project Manager**
+`Laravel` · Team of 5
 
 An online cinema platform with seat selection, food and beverage orders, and a loyalty program, with separate access for customers and admins.
 
@@ -65,7 +63,7 @@ An online cinema platform with seat selection, food and beverage orders, and a l
 A desktop application that brings medicine stock, sales transactions, and reporting into one system for admins and cashiers.
 
 ### PhotoSee · Photobooth Experience
-`Canva` · Team project
+`Figma` · Team project
 
 A themed photobooth concept covering the full journey, from choosing a frame and paying with QRIS at the kiosk to booking and collecting rewards on mobile.
 

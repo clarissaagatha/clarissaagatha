@@ -8,7 +8,7 @@
 
 ## About Me
 
-I am an Information Systems student at Universitas Multimedia Nusantara. My university projects range from dashboards and predictive models to app and system design, and I enjoy working out what users need and what the data shows. I am looking for an internship as a Business Intelligence, Data Analyst, or Business Analyst intern.
+I am an Information Systems student at Universitas Multimedia Nusantara. My university projects range from dashboards and predictive models to app and system design, and I enjoy working out what users need and what the data shows. I am looking for an internship as a Business Intelligence, Data Analyst, or Business Analyst.
 
 ---
 
@@ -24,7 +24,7 @@ I am an Information Systems student at Universitas Multimedia Nusantara. My univ
 ![CRISP-DM](https://img.shields.io/badge/CRISP--DM-4A7FB0?style=flat-square) ![Use Case & Activity Diagrams](https://img.shields.io/badge/Use_Case_%26_Activity_Diagrams-4A7FB0?style=flat-square) ![ERD](https://img.shields.io/badge/ERD-4A7FB0?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-4A7FB0?style=flat-square) ![Canva](https://img.shields.io/badge/Canva-4A7FB0?style=flat-square)
 
 **Machine Learning**<br>
-![Regression](https://img.shields.io/badge/Regression-5B7083?style=flat-square) ![Classification](https://img.shields.io/badge/Classification-5B7083?style=flat-square) ![Clustering](https://img.shields.io/badge/Clustering-5B7083?style=flat-square) ![NLP](https://img.shields.io/badge/NLP-5B7083?style=flat-square)
+![Regression](https://img.shields.io/badge/Regression-5B7083?style=flat-square) ![Classification](https://img.shields.io/badge/Classification-5B7083?style=flat-square) ![Clustering](https://img.shields.io/badge/Clustering-5B7083?style=flat-square)
 
 ---
 
